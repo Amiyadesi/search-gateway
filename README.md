@@ -336,7 +336,7 @@ threat-model details.
 
 ## License and attribution
 
-Original project code is available under the [MIT License](./LICENSE).
+Original project code is available under the [MITNC-1.0 License](./LICENSE).
 The bundled `groksearch-bridge/GrokSearch` component remains under its own MIT
 license. See [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md) for source and
 license details.
